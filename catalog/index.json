@@ -107,6 +107,66 @@
         "content_type": "text/html; charset=utf-8",
         "reason": "Resolved to recognized rhythm-game/download host"
       }
+    },
+    {
+      "artist": "Miguel García",
+      "song": "Rulemanes",
+      "download_url": "https://www.enchor.us/chart/63d63a8a7e270c27c5ccf70dd0be1736",
+      "source": "CCDG / Enchor",
+      "formats": "Clone Hero / YARG",
+      "charter": "C.H. Río de la Plata",
+      "source_page_url": "https://www.enchor.us/chart/63d63a8a7e270c27c5ccf70dd0be1736",
+      "notes": "",
+      "file": "songs/Miguel García - Rulemanes.md",
+      "redirect_analysis": {
+        "original_url": "https://www.enchor.us/chart/63d63a8a7e270c27c5ccf70dd0be1736",
+        "final_url": "https://www.enchor.us/chart/63d63a8a7e270c27c5ccf70dd0be1736",
+        "status_code": 200,
+        "redirects_to_song": true,
+        "hops": [],
+        "content_type": "text/html; charset=utf-8",
+        "reason": "Resolved to recognized rhythm-game/download host"
+      }
+    },
+    {
+      "artist": "Charly García",
+      "song": "No Bombardeen Buenos Aires",
+      "download_url": "https://www.enchor.us/chart/e7f722803c1f43ccd53f0af24283a114",
+      "source": "CCDG / Enchor",
+      "formats": "Clone Hero / YARG",
+      "charter": "highfine",
+      "source_page_url": "https://www.enchor.us/chart/e7f722803c1f43ccd53f0af24283a114",
+      "notes": "",
+      "file": "songs/Charly García - No Bombardeen Buenos Aires.md",
+      "redirect_analysis": {
+        "original_url": "https://www.enchor.us/chart/e7f722803c1f43ccd53f0af24283a114",
+        "final_url": "https://www.enchor.us/chart/e7f722803c1f43ccd53f0af24283a114",
+        "status_code": 200,
+        "redirects_to_song": true,
+        "hops": [],
+        "content_type": "text/html; charset=utf-8",
+        "reason": "Resolved to recognized rhythm-game/download host"
+      }
+    },
+    {
+      "artist": "Charly García",
+      "song": "Demoliendo Hoteles",
+      "download_url": "https://www.enchor.us/chart/ee99c787d1f681bc8c902bf3c601f47f",
+      "source": "CCDG / Enchor",
+      "formats": "Clone Hero / YARG",
+      "charter": "Delk; BarbaSNM; highfine; Sr Moog",
+      "source_page_url": "https://www.enchor.us/chart/ee99c787d1f681bc8c902bf3c601f47f",
+      "notes": "",
+      "file": "songs/Charly García - Demoliendo Hoteles.md",
+      "redirect_analysis": {
+        "original_url": "https://www.enchor.us/chart/ee99c787d1f681bc8c902bf3c601f47f",
+        "final_url": "https://www.enchor.us/chart/ee99c787d1f681bc8c902bf3c601f47f",
+        "status_code": 200,
+        "redirects_to_song": true,
+        "hops": [],
+        "content_type": "text/html; charset=utf-8",
+        "reason": "Resolved to recognized rhythm-game/download host"
+      }
     }
   ]
 }
