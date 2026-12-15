@@ -1,0 +1,11 @@
+{
+  "project": "Proyecto Cambalache - Argentina songs",
+  "scope": "Argentinian custom songs across rhythm games",
+  "supported_games": [
+    "Guitar Hero: Warriors of Rock",
+    "Rock Band 3",
+    "GHWTDE",
+    "Clone Hero / YARG"
+  ],
+  "songs": []
+}
