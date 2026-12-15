@@ -7,5 +7,106 @@
     "GHWTDE",
     "Clone Hero / YARG"
   ],
-  "songs": []
+  "songs": [
+    {
+      "artist": "Soda Stereo",
+      "song": "Soda Stereo (Full Album)",
+      "download_url": "https://www.enchor.us/chart/0d85db886f66787fe839b442ddf2ef09",
+      "source": "CCDG / Enchor",
+      "formats": "Clone Hero / YARG",
+      "charter": "highfine",
+      "source_page_url": "https://www.enchor.us/chart/0d85db886f66787fe839b442ddf2ef09",
+      "notes": "",
+      "file": "songs/Soda Stereo - Soda Stereo (Full Album).md",
+      "redirect_analysis": {
+        "original_url": "https://www.enchor.us/chart/0d85db886f66787fe839b442ddf2ef09",
+        "final_url": "https://www.enchor.us/chart/0d85db886f66787fe839b442ddf2ef09",
+        "status_code": 200,
+        "redirects_to_song": true,
+        "hops": [],
+        "content_type": "text/html; charset=utf-8",
+        "reason": "Resolved to recognized rhythm-game/download host"
+      }
+    },
+    {
+      "artist": "Soda Stereo",
+      "song": "Tele-Ka",
+      "download_url": "https://www.enchor.us/chart/40da9cedb3dfe283934db9ce1aab2ff2",
+      "source": "CCDG / Enchor",
+      "formats": "Clone Hero / YARG",
+      "charter": "highfine",
+      "source_page_url": "https://www.enchor.us/chart/40da9cedb3dfe283934db9ce1aab2ff2",
+      "notes": "",
+      "file": "songs/Soda Stereo - Tele-Ka.md",
+      "redirect_analysis": {
+        "original_url": "https://www.enchor.us/chart/40da9cedb3dfe283934db9ce1aab2ff2",
+        "final_url": "https://www.enchor.us/chart/40da9cedb3dfe283934db9ce1aab2ff2",
+        "status_code": 200,
+        "redirects_to_song": true,
+        "hops": [],
+        "content_type": "text/html; charset=utf-8",
+        "reason": "Resolved to recognized rhythm-game/download host"
+      }
+    },
+    {
+      "artist": "Soda Stereo",
+      "song": "Te Hacen Falta Vitaminas",
+      "download_url": "https://www.enchor.us/chart/43bf135fcb8d1934493833bbf0adeb40",
+      "source": "CCDG / Enchor",
+      "formats": "Clone Hero / YARG",
+      "charter": "highfine",
+      "source_page_url": "https://www.enchor.us/chart/43bf135fcb8d1934493833bbf0adeb40",
+      "notes": "",
+      "file": "songs/Soda Stereo - Te Hacen Falta Vitaminas.md",
+      "redirect_analysis": {
+        "original_url": "https://www.enchor.us/chart/43bf135fcb8d1934493833bbf0adeb40",
+        "final_url": "https://www.enchor.us/chart/43bf135fcb8d1934493833bbf0adeb40",
+        "status_code": 200,
+        "redirects_to_song": true,
+        "hops": [],
+        "content_type": "text/html; charset=utf-8",
+        "reason": "Resolved to recognized rhythm-game/download host"
+      }
+    },
+    {
+      "artist": "Soda Stereo",
+      "song": "Mi Novia Tiene Biceps",
+      "download_url": "https://www.enchor.us/chart/b701bcf5356a6cacbb0081b3927e2123",
+      "source": "CCDG / Enchor",
+      "formats": "Clone Hero / YARG",
+      "charter": "highfine",
+      "source_page_url": "https://www.enchor.us/chart/b701bcf5356a6cacbb0081b3927e2123",
+      "notes": "",
+      "file": "songs/Soda Stereo - Mi Novia Tiene Biceps.md",
+      "redirect_analysis": {
+        "original_url": "https://www.enchor.us/chart/b701bcf5356a6cacbb0081b3927e2123",
+        "final_url": "https://www.enchor.us/chart/b701bcf5356a6cacbb0081b3927e2123",
+        "status_code": 200,
+        "redirects_to_song": true,
+        "hops": [],
+        "content_type": "text/html; charset=utf-8",
+        "reason": "Resolved to recognized rhythm-game/download host"
+      }
+    },
+    {
+      "artist": "Soda Stereo",
+      "song": "Afrodisíacos",
+      "download_url": "https://www.enchor.us/chart/a928394729916d834c0e38c8ae89b7e8",
+      "source": "CCDG / Enchor",
+      "formats": "Clone Hero / YARG",
+      "charter": "highfine",
+      "source_page_url": "https://www.enchor.us/chart/a928394729916d834c0e38c8ae89b7e8",
+      "notes": "",
+      "file": "songs/Soda Stereo - Afrodisíacos.md",
+      "redirect_analysis": {
+        "original_url": "https://www.enchor.us/chart/a928394729916d834c0e38c8ae89b7e8",
+        "final_url": "https://www.enchor.us/chart/a928394729916d834c0e38c8ae89b7e8",
+        "status_code": 200,
+        "redirects_to_song": true,
+        "hops": [],
+        "content_type": "text/html; charset=utf-8",
+        "reason": "Resolved to recognized rhythm-game/download host"
+      }
+    }
+  ]
 }
